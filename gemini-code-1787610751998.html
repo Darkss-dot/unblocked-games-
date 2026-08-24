@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Games</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .game-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .game-card {
+      background-color: #1e1e1e;
+      border-radius: 8px;
+      padding: 15px;
+      text-decoration: none;
+      color: white;
+      transition: transform 0.2s;
+    }
+    .game-card:hover {
+      transform: scale(1.05);
+      background-color: #2a2a2a;
+    }
+    .game-card h3 {
+      margin: 10px 0 0 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Game Collection</h1>
+
+  <div class="game-grid">
+    <!-- Replace the href with the link to your game page or HTML5 embed -->
+    <a href="https://playcanv.as/p/2O2Oe372/" class="game-card" target="_blank">
+      <h3>3D Car Game</h3>
+    </a>
+    <a href="https://slither.io" class="game-card" target="_blank">
+      <h3>Slither</h3>
+    </a>
+  </div>
+
+</body>
+</html>
